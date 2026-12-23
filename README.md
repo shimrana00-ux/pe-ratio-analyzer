@@ -1,17 +1,21 @@
-# P/E Ratio & Valuation Analyzer
+# P/E Ratio Analyzer
 
-A free, browser-based financial analysis tool built as part of the **Eleanor Ridge** independent product portfolio.
+**Free standalone P/E ratio and relative valuation analyzer** by [Eleanor Ridge](https://github.com/shimrana00-ux).
 
-## Live application
+Compare a company’s current price-to-earnings multiple with a peer multiple and inspect a simple growth-adjusted PEG ratio.
 
-https://eleanor-ridge-strategies-engine.base44.app/portfolio/extra-apps/pe-ratio-analyzer/
+**Live tool:** [https://shimrana00-ux.github.io/pe-ratio-analyzer/](https://shimrana00-ux.github.io/pe-ratio-analyzer/)
 
-## Use
+## Features
+- Current P/E, PEG, and peer-implied price
+- Clean modern dark UI
+- 100% client-side
 
-Open `index.html` in a modern browser. Inputs and calculations run locally in the browser. Review the on-page assumptions and educational limitations before interpreting outputs.
+## Disclaimer
+For educational purposes only. This is not financial advice. Relative valuation is not intrinsic value. Peer multiples can be distorted by growth, margins, leverage, cyclicality, accounting choices, and risk. PEG is a rough heuristic and is not meaningful with zero or negative growth.
 
-## Access
+## License
+MIT — see [LICENSE](LICENSE)
 
-- No subscription or paywall.
-- No brokerage connection or trade execution.
-- Source repository: https://github.com/shimrana00-ux/pe-ratio-analyzer
+---
+Part of the [Eleanor Ridge](https://github.com/shimrana00-ux) free tools suite.
